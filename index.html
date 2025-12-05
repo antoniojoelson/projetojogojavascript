@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js" defer></script>
+
+    <title>Jogo do Mario</title>
+</head>
+
+<body>
+
+    <!-- TELA INICIAL -->
+    <div id="start-screen" class="menu-screen">
+		<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <h1>MARIO JUMP</h1>
+        <button id="start-btn">Jogar</button>
+    </div>
+
+    <!-- TELA DE GAME OVER -->
+    <div id="game-over-screen" class="menu-screen hidden">
+        <h1>GAME OVER</h1>
+        <p>Pontuação: <span id="final-score">0</span></p>
+        <p>Melhor Pontuação: <span id="best-score">0</span></p>
+        <button id="restart-btn">Reiniciar</button>
+        <button id="back-btn">Menu</button>
+    </div>
+
+    <!-- HUD de Pontuação -->
+    <div id="score" class="hidden">0</div>
+
+    <!-- JOGO -->
+    <div class="game-board hidden" id="game-board">
+        <img src="./imagens/clouds.png" class="clouds">
+        <img src="./imagens/mario.gif" class="mario">
+        <img src="./imagens/pipe.png" class="pipe">
+    </div>
+
+</body>
+</html>
